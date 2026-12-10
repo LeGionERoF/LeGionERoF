@@ -1,16 +1,29 @@
-## Hi there 👋
+### Привет! Я Влад 
 
-<!--
-**LeGionERoF/LeGionERoF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 2 курса УдГУ (ИВТ), Frontend-разработчик. 
+Специализируюсь на создании интерактивных веб-приложений с использованием React и TypeScript.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Мой главный проект
+
+**«Биржа проектов»** — веб-платформа для публикации IT-идей и поиска единомышленников.
+*   **Живой сайт:** [website-for-project.web.app](https://website-for-project.web.app)
+*   **Исходный код:** [github.com/LeGioneRoF/next-web](https://github.com/LeGioneRoF/next-web)
+*   **Стек:** React, TypeScript, Vite, Firebase (Auth, Firestore, Hosting), CSS.
+
+---
+
+### Навыки
+
+*   **Языки:** JavaScript, TypeScript, HTML, CSS.
+*   **Фронтенд:** React (Hooks, Context), Vite.
+*   **Бэкенд (BaaS):** Firebase (Authentication, Firestore).
+*   **Инструменты:** Git, GitHub, VS Code, Figma (базово).
+
+---
+
+### Как со мной связаться
+
+*   **Email:** flaysher.vladislav@mail.ru
+*   **Telegram:** @FlaysherVlad
